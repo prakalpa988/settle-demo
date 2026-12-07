@@ -1,4 +1,4 @@
-# settle-demo
+
 # Settle
 
 Settle is an AI-powered freelance payment workflow built for SingHacks by Tenity's Ripple Track.
